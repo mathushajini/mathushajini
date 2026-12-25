@@ -54,7 +54,7 @@
 
 Project repositories are being prepared for this portfolio.
 
- 📜 Professional Certifications
+## 📜 Professional Certifications
 
 - **Data Analytics & Business Intelligence** - The Yong Foundation
 - **Data Analytics Essentials** - Cisco Networking Academy
